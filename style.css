@@ -1,0 +1,147 @@
+@font-face {
+  font-family: "Young Serif Regular";
+  src: url("fonts/YoungSerif-Regular.ttf");
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("fonts/Outfit-VariableFont_wght.ttf");
+}
+
+h1 {
+  color: rgba(49, 46, 44, 1);
+  font-family: "Young Serif Regular";
+  line-height: 100%;
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Young Serif Regular";
+  color: rgba(133, 70, 50, 1);
+  line-height: 100%;
+}
+
+h3 {
+  color: rgba(122, 40, 78, 1);
+  font-family: "Outfit";
+  line-height: 100%;
+}
+
+body {
+  background-color: rgba(243, 229, 215, 1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-family: "Outfit";
+  line-height: 150%;
+}
+
+main {
+  width: 736px;
+  background-color: white;
+  border-radius: 20px;
+  margin: 128px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.main {
+  width: 656px;
+  margin: 40px auto;
+  color: rgba(95, 86, 77, 1);
+
+  font-size: 16px;
+}
+
+img {
+  height: 300px;
+  margin-bottom: 40px;
+}
+
+.Preparation {
+  background-color: rgba(255, 247, 251, 1);
+  padding: 24px;
+  border-radius: 12px;
+}
+h1 + p {
+  margin-bottom: 24px;
+}
+
+.Preparation p {
+  margin-top: 0;
+}
+
+.Preparation h3,
+.Preparation {
+  margin: 0;
+}
+
+.Preparation li::marker {
+  color: rgba(122, 40, 78, 1);
+}
+
+.Preparation ul {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  line-height: 2em;
+}
+
+ul li::marker {
+  color: rgba(133, 70, 50, 1);
+}
+
+ol li::marker {
+  color: rgba(133, 70, 50, 1);
+  font-weight: bold;
+}
+
+ul {
+  text-indent: 1em;
+  padding-left: 24px;
+  line-height: 2em;
+}
+
+ul li {
+  display: list-item;
+}
+
+ol {
+  padding-left: 24px;
+  line-height: 2em;
+}
+
+ol li {
+  display: list-item;
+  padding-left: 18px;
+}
+
+.underline {
+  margin: 32px 0;
+  border-bottom: 1px solid rgba(95, 86, 77, 0.2);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+tr {
+  height: 40px;
+}
+
+.bold {
+  font-weight: 700;
+  color: rgba(133, 70, 50, 1);
+  text-align: left;
+}
+
+td {
+  border-bottom: 1px solid rgba(95, 86, 77, 0.2);
+  text-indent: 2em;
+}
+
+.last {
+  border-bottom: none;
+}
